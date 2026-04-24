@@ -1,0 +1,230 @@
+{
+  "info": {
+    "_postman_id": "4cfb2632-869f-44a3-a05c-9d8a08b9c8d3",
+    "name": "tp_microsevices",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51819500",
+    "_collection_link": "https://go.postman.co/collection/51819500-4cfb2632-869f-44a3-a05c-9d8a08b9c8d3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Récupérer tous les films",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/movies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "movies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Récupérer un film par ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/movies/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "movies",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Récupérer toutes les séries",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/tvshows",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tvshows"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Récupérer une série par ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/tvshows/69eb9fe6f1f5f6049775a055",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tvshows",
+            "69eb9fe6f1f5f6049775a055"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create movie",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Inception_1\",\r\n  \"description\": \"Science fiction movie\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/movies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "movies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET ONE MOVIE",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/movies/69eb9d90036e350a67ef2b72",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "movies",
+            "69eb9d90036e350a67ef2b72"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UPDATE MOVIE",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Inception Updated\",\r\n  \"description\": \"Updated description\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/movies/69e682f3b2b18a1054dd9827",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "movies",
+            "69e682f3b2b18a1054dd9827"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE MOVIE",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Inception Updated\",\r\n  \"description\": \"Updated description\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/movies/69e682f3b2b18a1054dd9827",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "movies",
+            "69e682f3b2b18a1054dd9827"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Tvshows",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Breaking Bad\",\r\n  \"genre\": \"Drama\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/tvshows",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tvshows"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
